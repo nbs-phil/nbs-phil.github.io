@@ -47,19 +47,23 @@ body {
   font-size: 0.95rem;
   margin-top: 1rem;
   margin-bottom: 2rem;
-  color: #666;
+  color: #b42318;
 }
 
 .email-notice a {
-  color: inherit;
+  color: #b42318;
+  font-weight: 600;
   text-decoration: underline;
 }
+
 
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: 0 1.5rem;
 }
+
+
 
 .section {
   padding: 3.5rem 0;
