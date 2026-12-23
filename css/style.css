@@ -43,6 +43,18 @@ body {
   background: var(--bg);
 }
 
+.email-notice {
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  color: #666;
+}
+
+.email-notice a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
